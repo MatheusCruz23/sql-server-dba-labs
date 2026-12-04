@@ -149,8 +149,6 @@ Summarise the knowledge acquired and identify possible improvements.
 
 ---
 
----
-
 ## 📈 Project Progress
 
 This repository is an ongoing technical learning project.
