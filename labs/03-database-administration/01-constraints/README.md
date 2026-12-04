@@ -12,7 +12,7 @@ This lab documents my personal studies, with Power Tuning training and Microsoft
 
 ## 2. Lab objects
 
-- `dbo.Department`: `Id` is an `IDENTITY` primary key. `Name_Employee` is the column name used in the original exercise, although `DepartmentName` would be clearer.
+- `dbo.Department`: `Id` is an `IDENTITY` primary key and `Name_Department` stores the department name.
 - `dbo.Employee`: employee ID, name, email, age, payment, registration date, department reference.
 - Constraints: `PK_Department`, `PK_Employee`, `UQ_Employee_Email`, `FK_Employee_Department`, `CK_Employee_Age`, `CK_Employee_Payment`, and `DF_Employee_RegistrationDate`.
 
