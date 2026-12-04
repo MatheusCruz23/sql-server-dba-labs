@@ -55,7 +55,7 @@ My initial studies are based on the **Power Tuning — Tarefas do Dia a Dia de u
 |---|---|---|
 | 01 | Installation & Configuration | 🔄 In Progress |
 | 02 | Security & Access Management | ✅ Completed |
-| 03 | Database Administration | ⏳ Planned |
+| 03 | Database Administration | 🔄 In Progress |
 | 04 | Backup & Restore | ⏳ Planned |
 | 05 | SQL Server Agent & Jobs | ⏳ Planned |
 | 06 | Performance Tuning | ⏳ Planned |
@@ -144,6 +144,7 @@ Summarise the knowledge acquired and identify possible improvements.
 | Laboratory | Description | Status |
 |---|---|---|
 | [SQL Server Security & Access Management](labs/02-security-access/) | Authentication, logins, users, roles, GRANT, DENY, REVOKE, stored procedures, views, and cross-database access | 🧪 Documented — Retest Pending |
+| [SQL Server Constraints](labs/03-database-administration/01-constraints/) | PRIMARY KEY, FOREIGN KEY, UNIQUE, CHECK, DEFAULT, NOT NULL, ALTER TABLE and constraint validation | ✅ Completed |
 | [SQL Server Database Mail](labs/07-monitoring-alerts/01-database-mail/) | Database Mail configuration, SMTP connectivity and monitoring | ✅ Completed |
 
 ---
